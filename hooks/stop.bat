@@ -1,0 +1,3 @@
+@echo off
+:: 使用单行命令，确保逻辑连续：蜂鸣 -> 等待 -> 置顶
+powershell -NoProfile -ExecutionPolicy Bypass -Command "[console]::Beep(1000,200); [console]::Beep(1000,200); [console]::Beep(1000,200); Start-Sleep -s 1; $c='using System;using System.Runtime.InteropServices;public class W{[DllImport(\"user32.dll\")]public static extern bool ShowWindow(IntPtr h,int n);[DllImport(\"user32.dll\")]public static extern bool SetForegroundWindow(IntPtr h);[DllImport(\"kernel32.dll\")]public static extern IntPtr GetConsoleWindow();}'; Add-Type -TypeDefinition $c; $h=[W]::GetConsoleWindow(); [W]::ShowWindow($h,9); [W]::SetForegroundWindow($h)"

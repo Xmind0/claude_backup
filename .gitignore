@@ -1,0 +1,9 @@
+# 屏蔽掉所有的编译临时文件夹
+debug/
+todos/
+file-history/
+ide/
+projects/
+shell-snapshots/
+statsig/
+history.jsonl
